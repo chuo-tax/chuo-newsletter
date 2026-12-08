@@ -1,12 +1,15 @@
 {
   "video_id": "Y2znM1mjIio",
-  "status": "waiting_approval",
+  "status": "awaiting_manual_schedule",
   "title": "【納税×運用の方が増える】繰延節税の落とし穴を税理士経営者が徹底解説｜倒産防止共済・生命保険・経営セーフティ共済の正しい使い方",
   "notified_at": "2026-12-07",
-  "updated_at": "2026-12-08T22:48:12+09:00",
+  "updated_at": "2026-12-08T22:54:05+09:00",
   "subject": "【繰延節税】納税して運用した方が10年で約300万円多い",
   "html": "issues/20261208-Y2znM1mjIio.html",
   "test_campaign": "3z9086bb11d646acec38a1e9af94756a94204e345143ad94a3da7c21edf2cd9518",
   "preview": "https://ksyn-zcmp.campaign-view.jp/campaigns/SharedCampaignPreview.zc?c=html&cDgs=3z46a6905d7cd5c6a8a228644e12d20195e207df6f4e91e1b5263048a779119619",
-  "campaign_name": "20261208_繰延節税の落とし穴"
+  "campaign_name": "20261208_繰延節税の落とし穴",
+  "main_campaign": "3zd853bc592d794e70f7865463ffe46185b149ff769381b02e76bd030fc41e3e91",
+  "approved_at": "2026-12-08",
+  "planned_send": "2026-12-09T07:30+09:00（ZOHOの画面で担当者が予約）"
 }
