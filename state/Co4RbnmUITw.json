@@ -1,11 +1,13 @@
 {
   "video_id": "Co4RbnmUITw",
-  "status": "waiting_approval",
+  "status": "sent",
   "title": "【40歳以上は今すぐ確認！】金融所得の社会保険料対策に資産管理会社は必要？NISAや退職金まで税理士経営者が徹底解説！",
   "subject": "【金融所得と保険料】年金生活で年32万円増える例も",
   "html": "issues/20261214-Co4RbnmUITw.html",
-  "updated_at": "2026-12-14T19:11:57+09:00",
+  "updated_at": "2026-12-15T08:28:03+09:00",
   "test_campaign": "3z84a9b0d9186907a431066e2a9cec766eebeadf61d9bf0e837193e6bcb4903e7b",
   "preview": "https://ksyn-zcmp.campaign-view.jp/campaigns/SharedCampaignPreview.zc?c=html&cDgs=3zdce9b751c24dd02c5df60541d3ede5d3ed90b800d26cc1abead0fae9f26eae6e",
-  "campaign_name": "20261214_金融所得と保険料"
+  "campaign_name": "20261214_金融所得と保険料",
+  "main_campaign": "3z647e2a1be3be20dbc9bfcd5c414c56ef8b8c1e237374c5f15e604ab8075fd843",
+  "sent_at": "2026-12-15T08:28:03+09:00"
 }
