@@ -1,12 +1,14 @@
 {
   "video_id": "9-mwHxLbAEA",
-  "status": "waiting_approval",
+  "status": "sent",
   "title": "【利益が出たら不動産を買うべき？】会社で不動産を買っていい社長・やめた方がいい社長の違いを税理士経営者が徹底解説！",
   "subject": "【会社で不動産】償却後に年60万円の持ち出し",
   "html": "issues/20261221-9-mwHxLbAEA.html",
   "source": "youtube_transcript",
-  "updated_at": "2026-12-21T18:49:00+09:00",
+  "updated_at": "2026-12-21T18:51:59+09:00",
   "test_campaign": "3zd75c6f082ce3ad2247ffa1d0c072e365758ff8a63a8b8a9834660e5bff86a67c",
   "preview": "https://ksyn-zcmp.campaign-view.jp/campaigns/SharedCampaignPreview.zc?c=html&cDgs=3z7dee6904c7865a12b9b15c2609ce831481da0335adfc824376aefd86947ac224",
-  "campaign_name": "20261221_会社で不動産を買う"
+  "campaign_name": "20261221_会社で不動産を買う",
+  "main_campaign": "3z0192d495d2abcb52274865174e246347889f85f45802c25993b5d9d25e8479bd",
+  "sent_at": "2026-12-21T18:51:55+09:00"
 }
